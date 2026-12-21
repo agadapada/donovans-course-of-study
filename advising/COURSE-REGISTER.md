@@ -19,8 +19,8 @@ This is the inventory of potential and active structured learning. A listing her
 |---|---|---|---|---|
 | RHCSA / EX200, RHEL 10 | Red Hat | Active long-range target | Primary professional outcome | Target: pass by end of 2027. Use current official objectives and practical labs. |
 | The Odin Project — Ruby path | The Odin Project | Active | Structured web-development and programming practice | Use the course as a framework for a real project, not as passive lesson consumption. |
-| University of Helsinki — Introduction to Programming (Python MOOC) | University of Helsinki | Planned | Formal programming foundations | Listed as 5 ECTS in the 2026 MOOC material. Sequence before the Advanced Course. |
-| University of Helsinki — Advanced Course in Programming (Python MOOC) | University of Helsinki | Planned | Deeper programming practice | Listed as 5 ECTS; follow the introductory course. Verify current assessment and registration instructions. |
+| University of Helsinki — Introduction to Programming (Python MOOC) | University of Helsinki | Planned | Formal programming foundations | 5 ECTS; current 2026–27 English implementation listed as free. Credit deadline currently listed as 5 June 2027. Verify live details before starting. |
+| University of Helsinki — Advanced Course in Programming (Python MOOC) | University of Helsinki | Planned | Deeper programming practice | 5 ECTS; listed as the sequential follow-on to Introduction to Programming. Verify implementation dates, language, and credit instructions. |
 | University of Helsinki — Full Stack Open | University of Helsinki | Exploratory / planned | Full-stack web development | Reassess after the current Odin cycle; avoid duplicating coursework unnecessarily. |
 | University of Helsinki — Computers and Society / related offerings | University of Helsinki | Exploratory | Context, ethics, and computing culture | Identify an exact current course before scheduling. |
 | LabEx Linux / RHCSA / C labs | LabEx | Reference | Supplemental practice | Useful as a lab supplement, not the core curriculum or sole evidence of competence. |
@@ -53,9 +53,13 @@ Do not pursue certifications simply to collect badges. Before committing to an a
 
 ## Credit-bearing study: important distinction
 
-A MOOC can provide free access to learning materials and still have a separate process for registering official university credits. For University of Helsinki courses, check the individual course page and Open University instructions. The 2026 Python MOOC describes an exam and a subsequent Open University registration step for credits.
+A MOOC can provide free access to learning materials and still have a separate process for registering official university credits. The current University of Helsinki English-language Introduction to Programming listing is 5 ECTS, free of charge, and states that course completion and the exam must be completed by 5 June 2027 to be eligible for credits. The Advanced Course is a separate 5 ECTS follow-on. The Python MOOC requires successful completion of exercises and an exam, followed by the Open University registration process. Check the live course pages because dates and course implementations can change.
 
-University credits recorded by Helsinki are real academic records. Transfer to another institution is a separate decision made by the receiving institution. Preserve the transcript, course description, syllabus, learning outcomes, workload, and assessment details in case a future college asks for them.
+ECTS is a workload measure, not simply a badge: the European Commission's ECTS guide describes 1 ECTS as typically corresponding to 25–30 hours of work. A 5 ECTS course therefore represents roughly 125–150 hours as a planning estimate. The actual time varies by learner and course.
+
+University credits recorded by Helsinki are real academic records. Transfer to another institution is a separate decision made by the receiving institution. The MOOC FAQ says a transcript will likely suffice for a transfer application but directs learners to check with the receiving institution. Preserve the transcript, course description, syllabus, learning outcomes, workload, and assessment details in case a future college asks for them.
+
+Current references: [Introduction to Programming](https://opin.fi/en/study-options/HY/introduction-to-programming/56317c20-91b7-432c-8135-d50cc0c40aed), [Advanced Course in Programming](https://opin.fi/en/study-options/HY/advanced-course-in-programming/be77bc01-06f3-4802-af61-f207b6b97404/implementations/356511b6-a425-44c3-bc6c-fa5334ae1f94), [MOOC FAQ](https://programming-26.mooc.fi/faq/), and [ECTS User's Guide](https://education.ec.europa.eu/sites/default/files/document-library-docs/ects-users-guide_en.pdf).
 
 ## Record course completion
 
