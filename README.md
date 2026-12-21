@@ -88,3 +88,11 @@ in space and time.
 
   (^-^)
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+---
+
+## Study advising
+
+The evolving course of study, learner profile, roadmap, and records for advisory sessions and practical diagnostics live in the [advising/](advising/README.md) directory.
+
+Start with the [advising overview](advising/README.md).
