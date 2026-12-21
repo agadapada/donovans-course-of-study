@@ -85,7 +85,7 @@ Potential University of Helsinki sequence:
 3. Reassess whether Full Stack Open or another Helsinki course adds something not already learned through The Odin Project and current projects.
 4. Consider computing, society, AI, security, or other courses when they support the wider curriculum.
 
-The 2026 Python MOOC describes Introduction to Programming and Advanced Course in Programming as separate 5 ECTS courses. The introductory course covers parts 1–7 and the advanced course parts 8–14. Confirm current course dates, language, assessment, credit-registration steps, and fees on the course pages before beginning.
+The University of Helsinki's current English-language 2026–27 listing shows Introduction to Programming (Python, 5 ECTS) as free and open for independent study, with a June 5, 2027 deadline to complete the course and exam for credit. The Advanced Course in Programming is listed as a separate 5 ECTS follow-on. The course material site and implementation listings can display different availability dates, so check the live course and MOOC pages before committing. Passing the required exercises and exam, then completing the Open University registration process, is required for an official credit record. See the [Introduction to Programming listing](https://opin.fi/en/study-options/HY/introduction-to-programming/56317c20-91b7-432c-8135-d50cc0c40aed), [Advanced Course listing](https://opin.fi/en/study-options/HY/advanced-course-in-programming/be77bc01-06f3-4802-af61-f207b6b97404/implementations/356511b6-a425-44c3-bc6c-fa5334ae1f94), and [MOOC material and exam information](https://programming-26.mooc.fi/).
 
 ### E. Computing history, culture, design, and society
 
